@@ -2,20 +2,18 @@
 
 BTEC International Level 3 IT - Unit 7, Learning Aim A, Task 1.
 
-Study and evaluation report comparing two mobile apps:
+Study and evaluation report (Arabic, RTL) comparing two mobile apps:
 
-- Discord - native app (Kotlin/Java on Android, Swift/Objective-C on iOS)
-- Pinterest - hybrid app (React Native with native modules)
+- Discord - hybrid app (React Native UI with native modules for calls and notifications)
+- Pinterest - native app (Swift/Objective-C on iOS, Kotlin/Java on Android)
 
 Devices:
 
 - iPhone 13 (iOS 27)
-- Galaxy A17 tablet (Android 16)
+- Tablet (a) (Android 14)
 
 Files:
 
-- Unit7_LearningAimA_Discord_Pinterest.docx - editable report (Arabic, RTL, black and white tables, 9 pages, 6 tablet screenshots).
-- Unit7_LearningAimA_Discord_Pinterest.pdf - print-ready version of the same report.
-- screenshots/ - the six tablet screenshots used in the report (Discord and Pinterest on the Galaxy A17 tablet).
-
-Note: the report covers both devices in the comparison, but the screenshots included are from the tablet only. Fill in the student name, class and date on the cover page before submitting.
+- Unit7_LearningAimA_Discord_Pinterest.docx - editable report (14 pages: 12 template pages + 2 captioned screenshot appendix pages, A4 portrait, black and white tables).
+- Unit7_LearningAimA_Discord_Pinterest.pdf - print-ready export of the same report.
+- screenshots/ - the 16 screenshots used in the report (iPhone 13 and tablet (a), Discord and Pinterest).
